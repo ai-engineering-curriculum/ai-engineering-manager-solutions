@@ -2,7 +2,7 @@
 
 AI Engineering Curriculum · Level 45 · [learning](https://github.com/ai-engineering-curriculum/ai-engineering-manager-learning) · [solutions](https://github.com/ai-engineering-curriculum/ai-engineering-manager-solutions)
 
-_Generated 2026-11-15 by `aicg org completeness`._
+_Generated 2026-12-27 by `aicg org completeness`._
 
 **Overall: 50%**
 
@@ -25,7 +25,7 @@ _Generated 2026-11-15 by `aicg org completeness`._
 | `mod-108-performance-management-and-growth-for-ai-engineers` | ✅ Complete | 34,932 | 7 | 4 | — | 0/4 |
 | `mod-109-team-shape-span-and-ai-operating-cadence` | ✅ Complete | 33,780 | 6 | 4 | — | 0/4 |
 | `mod-110-budget-finops-and-build-vs-buy` | ✅ Complete | 5,684 | 1 | 4 | — | 0/4 |
-| `mod-111-cross-functional-partnership` | ✅ Complete | 29,620 | 7 | 4 | — | 0/4 |
+| `mod-111-cross-functional-partnership` | ✅ Complete | 29,483 | 7 | 4 | — | 0/4 |
 | `mod-112-executive-communication-and-stakeholder-reporting` | ✅ Complete | 29,893 | 6 | 4 | — | 0/4 |
 
 ## How this is calculated
