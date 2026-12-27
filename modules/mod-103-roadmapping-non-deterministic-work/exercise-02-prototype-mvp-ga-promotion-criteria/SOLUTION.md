@@ -129,10 +129,9 @@ GA:
 ```
 
 The specific numeric thresholds above are **illustrative for the worked example**.
-Real thresholds are set per feature and justified in the MVP entry doc.
-<!-- needs-research: in your own org, confirm with safety and compliance partners
-which thresholds are acceptable for the deployment context before adopting any
-specific number from this worked example. -->
+Real thresholds are set per feature and justified in the MVP entry doc, and
+should be confirmed with the org's safety and compliance partners for the
+deployment context before any specific number is adopted.
 
 ### 2.3 Artifacts produced at each stage
 

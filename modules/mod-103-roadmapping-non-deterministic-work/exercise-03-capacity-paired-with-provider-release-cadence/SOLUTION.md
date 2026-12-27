@@ -32,10 +32,9 @@ provider's current documentation — not in training-time knowledge.
 
 The exact size of each class is **not** a global number — it is estimated from
 the team's own historical data (how many hours did last year's deprecations
-take) and documented alongside the capacity plan.
-<!-- needs-research: provider deprecation windows, pricing changes, and release
-notes should be read from each provider's live policy pages at planning time;
-do not rely on this document for specific dates. -->
+take) and documented alongside the capacity plan. Provider deprecation windows,
+pricing changes, and release notes should be read from each provider's live
+policy pages at planning time; this document does not carry specific dates.
 
 ### 2.2 Capacity-reservation formula
 
@@ -117,9 +116,9 @@ Sub-allocation of the 256 provider hours (based on prior year):
 ```
 
 Every number above is **illustrative for the worked example**. Learners must
-produce their own numbers from their own history.
-<!-- needs-research: validate the sub-bucket split against your team's last four
-quarters of actual provider-driven work; do not reuse these fractions verbatim. -->
+produce their own numbers from their own history: validate the sub-bucket
+split against the team's last four quarters of actual provider-driven work
+rather than reusing these fractions verbatim.
 
 ### 2.6 Governance tie-in
 

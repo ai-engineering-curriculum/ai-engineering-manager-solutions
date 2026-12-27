@@ -150,10 +150,10 @@ Handoff ceremony outcome:
   - Next step: feature enters MVP stage under exercise-02
 ```
 
-Numbers and names above are **illustrative for the worked example**.
-<!-- needs-research: the specific tolerance for eval baseline reproduction, and
-the length of the research support window, should be set per handoff with
-input from both teams; neither is a global constant. -->
+Numbers and names above are **illustrative for the worked example**. The
+specific tolerance for eval baseline reproduction and the length of the
+research support window should be set per handoff with input from both
+teams; neither is a global constant.
 
 ## 3. Validation steps
 
